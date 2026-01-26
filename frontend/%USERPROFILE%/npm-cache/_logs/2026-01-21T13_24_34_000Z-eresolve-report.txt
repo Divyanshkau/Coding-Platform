@@ -1,0 +1,22 @@
+'Log files:
+F:\talent-IQ-master\frontend\%USERPROFILE%\npm-cache\_logs\2026-01-21T13_24_34_000Z-debug-0.log
+
+# npm resolution error report
+
+While resolving: frontend@0.0.0
+Found: @clerk/clerk-react@5.53.3
+node_modules/@clerk/clerk-react
+  @clerk/clerk-react@"^5.53.3" from the root project
+
+Could not resolve dependency:
+@clerk/clerk-react@"^5.53.3" from the root project
+
+Conflicting peer dependency: react@19.2.3
+node_modules/react
+  peer react@"^18.0.0 || ~19.0.3 || ~19.1.4 || ~19.2.3 || ~19.3.0-0" from @clerk/clerk-react@5.59.4
+  node_modules/@clerk/clerk-react
+    @clerk/clerk-react@"^5.53.3" from the root project
+
+Fix the upstream dependency conflict, or retry
+this command with --force or --legacy-peer-deps
+to accept an incorrect (and potentially broken) dependency resolution.

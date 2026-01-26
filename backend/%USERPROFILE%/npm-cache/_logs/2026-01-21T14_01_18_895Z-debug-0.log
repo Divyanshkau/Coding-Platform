@@ -1,0 +1,201 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Users\Dell\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.1.0
+2 info using node@v22.14.0
+3 silly config load:file:C:\Users\Dell\AppData\Roaming\npm\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\Dell\.npmrc
+5 silly config load:file:C:\Users\Dell\AppData\Roaming\npm\etc\npmrc
+6 verbose title npm install npm@11.7.0
+7 verbose argv "install" "--global" "npm@11.7.0"
+8 verbose logfile logs-max:10 dir:F:\talent-IQ-master\backend\%USERPROFILE%\npm-cache\_logs\2026-01-21T14_01_18_895Z-
+9 verbose logfile F:\talent-IQ-master\backend\%USERPROFILE%\npm-cache\_logs\2026-01-21T14_01_18_895Z-debug-0.log
+10 silly logfile done cleaning log files
+11 http fetch GET 200 https://registry.npmjs.org/npm 537ms (cache miss)
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 silly idealTree buildDeps
+14 silly fetch manifest npm@11.7.0
+15 silly packumentCache full:https://registry.npmjs.org/npm cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/npm 1829ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/npm set size:undefined disposed:false
+18 silly placeDep ROOT npm@11.7.0 OK for:  want: 11.7.0
+19 silly reify mark retired [
+19 silly reify   'C:\\Users\\Dell\\AppData\\Roaming\\npm\\node_modules\\npm',
+19 silly reify   'C:\\Users\\Dell\\AppData\\Roaming\\npm\\npm',
+19 silly reify   'C:\\Users\\Dell\\AppData\\Roaming\\npm\\npm.cmd',
+19 silly reify   'C:\\Users\\Dell\\AppData\\Roaming\\npm\\npm.ps1',
+19 silly reify   'C:\\Users\\Dell\\AppData\\Roaming\\npm\\npx',
+19 silly reify   'C:\\Users\\Dell\\AppData\\Roaming\\npm\\npx.cmd',
+19 silly reify   'C:\\Users\\Dell\\AppData\\Roaming\\npm\\npx.ps1'
+19 silly reify ]
+20 silly reify moves {
+20 silly reify   'C:\\Users\\Dell\\AppData\\Roaming\\npm\\node_modules\\npm': 'C:\\Users\\Dell\\AppData\\Roaming\\npm\\node_modules\\.npm-BGu8Ds7H',
+20 silly reify   'C:\\Users\\Dell\\AppData\\Roaming\\npm\\npm': 'C:\\Users\\Dell\\AppData\\Roaming\\npm\\.npm-mqkyHEN0',
+20 silly reify   'C:\\Users\\Dell\\AppData\\Roaming\\npm\\npm.cmd': 'C:\\Users\\Dell\\AppData\\Roaming\\npm\\.npm.cmd-ZL9U6Pr0',
+20 silly reify   'C:\\Users\\Dell\\AppData\\Roaming\\npm\\npm.ps1': 'C:\\Users\\Dell\\AppData\\Roaming\\npm\\.npm.ps1-5St4pay2',
+20 silly reify   'C:\\Users\\Dell\\AppData\\Roaming\\npm\\npx': 'C:\\Users\\Dell\\AppData\\Roaming\\npm\\.npx-0mSx6QRg',
+20 silly reify   'C:\\Users\\Dell\\AppData\\Roaming\\npm\\npx.cmd': 'C:\\Users\\Dell\\AppData\\Roaming\\npm\\.npx.cmd-hVVfjIwQ',
+20 silly reify   'C:\\Users\\Dell\\AppData\\Roaming\\npm\\npx.ps1': 'C:\\Users\\Dell\\AppData\\Roaming\\npm\\.npx.ps1-7d4YoFnd'
+20 silly reify }
+21 http cache npm@https://registry.npmjs.org/npm/-/npm-11.7.0.tgz 0ms (cache hit)
+22 silly tarball no local data for npm@https://registry.npmjs.org/npm/-/npm-11.7.0.tgz. Extracting by manifest.
+23 http fetch GET 200 https://registry.npmjs.org/npm/-/npm-11.7.0.tgz 9677ms (cache miss)
+24 silly CHANGE node_modules/npm
+25 silly REMOVE node_modules/npm/node_modules/@pkgjs/parseargs
+26 silly CHANGE node_modules/npm/node_modules/@tufjs/models
+27 silly CHANGE node_modules/npm/node_modules/@sigstore/sign
+28 silly CHANGE node_modules/npm/node_modules/@sigstore/verify
+29 silly REMOVE node_modules/npm/node_modules/@isaacs/cliui
+30 silly REMOVE node_modules/npm/node_modules/@isaacs/cliui/node_modules/emoji-regex
+31 silly REMOVE node_modules/npm/node_modules/@isaacs/cliui/node_modules/ansi-regex
+32 silly REMOVE node_modules/npm/node_modules/@isaacs/cliui/node_modules/strip-ansi
+33 silly REMOVE node_modules/npm/node_modules/@isaacs/cliui/node_modules/string-width
+34 silly CHANGE node_modules/npm/node_modules/@sigstore/tuf
+35 silly CHANGE node_modules/npm/node_modules/@sigstore/protobuf-specs
+36 silly CHANGE node_modules/npm/node_modules/@sigstore/core
+37 silly CHANGE node_modules/npm/node_modules/@npmcli/run-script
+38 silly CHANGE node_modules/npm/node_modules/@sigstore/bundle
+39 silly CHANGE node_modules/npm/node_modules/@npmcli/redact
+40 silly CHANGE node_modules/npm/node_modules/@npmcli/promise-spawn
+41 silly CHANGE node_modules/npm/node_modules/@npmcli/query
+42 silly CHANGE node_modules/npm/node_modules/@npmcli/package-json
+43 silly REMOVE node_modules/npm/node_modules/wrap-ansi
+44 silly REMOVE node_modules/npm/node_modules/wrap-ansi/node_modules/strip-ansi
+45 silly REMOVE node_modules/npm/node_modules/wrap-ansi/node_modules/string-width
+46 silly REMOVE node_modules/npm/node_modules/wrap-ansi/node_modules/emoji-regex
+47 silly REMOVE node_modules/npm/node_modules/wrap-ansi/node_modules/ansi-regex
+48 silly CHANGE node_modules/npm/node_modules/@npmcli/node-gyp
+49 silly CHANGE node_modules/npm/node_modules/@npmcli/name-from-folder
+50 silly CHANGE node_modules/npm/node_modules/@npmcli/metavuln-calculator
+51 silly CHANGE node_modules/npm/node_modules/@npmcli/map-workspaces
+52 silly CHANGE node_modules/npm/node_modules/@npmcli/git
+53 silly REMOVE node_modules/npm/node_modules/wrap-ansi-cjs
+54 silly REMOVE node_modules/npm/node_modules/wrap-ansi-cjs/node_modules/ansi-styles
+55 silly CHANGE node_modules/npm/node_modules/@npmcli/installed-package-contents
+56 silly CHANGE node_modules/npm/node_modules/@npmcli/fs
+57 silly CHANGE node_modules/npm/node_modules/@npmcli/config
+58 silly CHANGE node_modules/npm/node_modules/@npmcli/arborist
+59 silly CHANGE node_modules/npm/node_modules/@npmcli/agent
+60 silly CHANGE node_modules/npm/node_modules/tiny-relative-date
+61 silly CHANGE node_modules/npm/node_modules/write-file-atomic
+62 silly CHANGE node_modules/npm/node_modules/which
+63 silly REMOVE node_modules/npm/node_modules/which/node_modules/isexe
+64 silly CHANGE node_modules/npm/node_modules/validate-npm-package-name
+65 silly REMOVE node_modules/npm/node_modules/strip-ansi-cjs
+66 silly CHANGE node_modules/npm/node_modules/unique-slug
+67 silly CHANGE node_modules/npm/node_modules/unique-filename
+68 silly REMOVE node_modules/npm/node_modules/string-width-cjs
+69 silly CHANGE node_modules/npm/node_modules/tuf-js
+70 silly CHANGE node_modules/npm/node_modules/spdx-license-ids
+71 silly CHANGE node_modules/npm/node_modules/supports-color
+72 silly CHANGE node_modules/npm/node_modules/tar
+73 silly REMOVE node_modules/npm/node_modules/tar/node_modules/minipass
+74 silly REMOVE node_modules/npm/node_modules/tar/node_modules/fs-minipass
+75 silly REMOVE node_modules/npm/node_modules/tar/node_modules/fs-minipass/node_modules/minipass
+76 silly CHANGE node_modules/npm/node_modules/qrcode-terminal
+77 silly REMOVE node_modules/npm/node_modules/sprintf-js
+78 silly CHANGE node_modules/npm/node_modules/ssri
+79 silly REMOVE node_modules/npm/node_modules/shebang-command
+80 silly REMOVE node_modules/npm/node_modules/shebang-regex
+81 silly REMOVE node_modules/npm/node_modules/rimraf
+82 silly CHANGE node_modules/npm/node_modules/read
+83 silly CHANGE node_modules/npm/node_modules/socks
+84 silly CHANGE node_modules/npm/node_modules/promzard
+85 silly CHANGE node_modules/npm/node_modules/sigstore
+86 silly REMOVE node_modules/npm/node_modules/package-json-from-dist
+87 silly CHANGE node_modules/npm/node_modules/semver
+88 silly REMOVE node_modules/npm/node_modules/read-package-json-fast
+89 silly REMOVE node_modules/npm/node_modules/path-key
+90 silly CHANGE node_modules/npm/node_modules/read-cmd-shim
+91 silly REMOVE node_modules/npm/node_modules/promise-inflight
+92 silly CHANGE node_modules/npm/node_modules/p-map
+93 silly CHANGE node_modules/npm/node_modules/proggy
+94 silly CHANGE node_modules/npm/node_modules/npm-user-validate
+95 silly CHANGE node_modules/npm/node_modules/npm-profile
+96 silly CHANGE node_modules/npm/node_modules/libnpmpack
+97 silly CHANGE node_modules/npm/node_modules/proc-log
+98 silly CHANGE node_modules/npm/node_modules/postcss-selector-parser
+99 silly REMOVE node_modules/npm/node_modules/normalize-package-data
+100 silly CHANGE node_modules/npm/node_modules/path-scurry
+101 silly CHANGE node_modules/npm/node_modules/mute-stream
+102 silly CHANGE node_modules/npm/node_modules/parse-conflict-json
+103 silly CHANGE node_modules/npm/node_modules/npm-registry-fetch
+104 silly REMOVE node_modules/npm/node_modules/npm-registry-fetch/node_modules/minizlib
+105 silly CHANGE node_modules/npm/node_modules/pacote
+106 silly CHANGE node_modules/npm/node_modules/npm-pick-manifest
+107 silly CHANGE node_modules/npm/node_modules/npm-package-arg
+108 silly CHANGE node_modules/npm/node_modules/npm-packlist
+109 silly CHANGE node_modules/npm/node_modules/libnpmversion
+110 silly CHANGE node_modules/npm/node_modules/npm-normalize-package-bin
+111 silly CHANGE node_modules/npm/node_modules/npm-install-checks
+112 silly CHANGE node_modules/npm/node_modules/npm-audit-report
+113 silly CHANGE node_modules/npm/node_modules/npm-bundled
+114 silly CHANGE node_modules/npm/node_modules/nopt
+115 silly REMOVE node_modules/npm/node_modules/nopt/node_modules/abbrev
+116 silly CHANGE node_modules/npm/node_modules/node-gyp
+117 silly REMOVE node_modules/npm/node_modules/node-gyp/node_modules/yallist
+118 silly REMOVE node_modules/npm/node_modules/node-gyp/node_modules/mkdirp
+119 silly REMOVE node_modules/npm/node_modules/node-gyp/node_modules/tar
+120 silly REMOVE node_modules/npm/node_modules/node-gyp/node_modules/minizlib
+121 silly REMOVE node_modules/npm/node_modules/node-gyp/node_modules/chownr
+122 silly CHANGE node_modules/npm/node_modules/libnpmteam
+123 silly REMOVE node_modules/npm/node_modules/mkdirp
+124 silly CHANGE node_modules/npm/node_modules/minizlib
+125 silly REMOVE node_modules/npm/node_modules/minizlib/node_modules/minipass
+126 silly CHANGE node_modules/npm/node_modules/libnpmsearch
+127 silly CHANGE node_modules/npm/node_modules/minipass-fetch
+128 silly REMOVE node_modules/npm/node_modules/minipass-fetch/node_modules/minizlib
+129 silly CHANGE node_modules/npm/node_modules/libnpmpublish
+130 silly CHANGE node_modules/npm/node_modules/make-fetch-happen
+131 silly REMOVE node_modules/npm/node_modules/make-fetch-happen/node_modules/negotiator
+132 silly CHANGE node_modules/npm/node_modules/libnpmaccess
+133 silly CHANGE node_modules/npm/node_modules/minimatch
+134 silly CHANGE node_modules/npm/node_modules/libnpmdiff
+135 silly CHANGE node_modules/npm/node_modules/libnpmexec
+136 silly CHANGE node_modules/npm/node_modules/libnpmorg
+137 silly CHANGE node_modules/npm/node_modules/lru-cache
+138 silly CHANGE node_modules/npm/node_modules/is-cidr
+139 silly CHANGE node_modules/npm/node_modules/isexe
+140 silly REMOVE node_modules/npm/node_modules/jackspeak
+141 silly CHANGE node_modules/npm/node_modules/libnpmfund
+142 silly CHANGE node_modules/npm/node_modules/exponential-backoff
+143 silly CHANGE node_modules/npm/node_modules/init-package-json
+144 silly CHANGE node_modules/npm/node_modules/json-parse-even-better-errors
+145 silly REMOVE node_modules/npm/node_modules/jsbn
+146 silly REMOVE node_modules/npm/node_modules/foreground-child
+147 silly CHANGE node_modules/npm/node_modules/ip-address
+148 silly CHANGE node_modules/npm/node_modules/ini
+149 silly CHANGE node_modules/npm/node_modules/ignore-walk
+150 silly CHANGE node_modules/npm/node_modules/hosted-git-info
+151 silly CHANGE node_modules/npm/node_modules/http-cache-semantics
+152 silly CHANGE node_modules/npm/node_modules/diff
+153 silly CHANGE node_modules/npm/node_modules/glob
+154 silly REMOVE node_modules/npm/node_modules/cross-spawn
+155 silly REMOVE node_modules/npm/node_modules/cross-spawn/node_modules/which
+156 silly REMOVE node_modules/npm/node_modules/eastasianwidth
+157 silly CHANGE node_modules/npm/node_modules/cidr-regex
+158 silly REMOVE node_modules/npm/node_modules/color-name
+159 silly CHANGE node_modules/npm/node_modules/cssesc
+160 silly REMOVE node_modules/npm/node_modules/color-convert
+161 silly CHANGE node_modules/npm/node_modules/debug
+162 silly CHANGE node_modules/npm/node_modules/binary-extensions
+163 silly CHANGE node_modules/npm/node_modules/aproba
+164 silly REMOVE node_modules/npm/node_modules/ansi-styles
+165 silly CHANGE node_modules/npm/node_modules/cmd-shim
+166 silly CHANGE node_modules/npm/node_modules/ci-info
+167 silly CHANGE node_modules/npm/node_modules/chownr
+168 silly CHANGE node_modules/npm/node_modules/cacache
+169 silly REMOVE node_modules/npm/node_modules/cacache/node_modules/yallist
+170 silly REMOVE node_modules/npm/node_modules/cacache/node_modules/minizlib
+171 silly REMOVE node_modules/npm/node_modules/cacache/node_modules/tar
+172 silly REMOVE node_modules/npm/node_modules/cacache/node_modules/mkdirp
+173 silly REMOVE node_modules/npm/node_modules/cacache/node_modules/chownr
+174 silly CHANGE node_modules/npm/node_modules/chalk
+175 silly CHANGE node_modules/npm/node_modules/bin-links
+176 silly CHANGE node_modules/npm/node_modules/agent-base
+177 silly CHANGE node_modules/npm/node_modules/brace-expansion
+178 silly CHANGE node_modules/npm/node_modules/abbrev
+179 verbose cwd F:\talent-IQ-master\backend
+180 verbose os Windows_NT 10.0.26220
+181 verbose node v22.14.0
+182 verbose npm  v11.1.0
+183 verbose exit 0
+184 info ok
